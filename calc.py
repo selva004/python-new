@@ -1,12 +1,12 @@
-def deposit(ammount , total_ammount):
+def deposit(amount , total_amount):
 
-    total_ammount += ammount
-    return total_ammount
+    total_amount += amount
+    return total_amount
 
-def withdraw(ammount , total_ammount):
-    if ammount > total_ammount:
+def withdraw(amount , total_amount):
+    if amount > total_amount:
         print("Insufficent balance , lease try again....!")    
         return False
     else:
-        total_ammount -= ammount
-        return total_ammount        
+        total_amount -= amount
+        return total_amount        
