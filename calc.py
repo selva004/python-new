@@ -1,4 +1,4 @@
-def deposit(ammount , total_ammount):
+def deposite(ammount , total_ammount):
 
     total_ammount += ammount
     return total_ammount
